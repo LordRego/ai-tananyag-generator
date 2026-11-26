@@ -1,0 +1,11 @@
+{
+  "target_language": "hu",
+  "model": "qwen3:4b-instruct",
+  "num_ctx": 16384,
+  "num_predict": 6000,
+  "rate": "+1%",
+  "voices": {},
+  "course_line": "",
+  "author_line": "",
+  "pronunciation": {}
+}

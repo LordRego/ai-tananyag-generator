@@ -1,0 +1,27 @@
+# Generált fájlok
+output/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Nagy médiafájlok a bemenetben
+input/*.mp4
+input/*.mkv
+input/*.mov
+input/*.mp3
+input/*.wav
+input/*.m4a
+
+# Opcionális: privát leirat, saját képek
+# input/transkript.txt
+# images/
+
+# PowerPoint lock-fájl, szerkesztők, rendszerfájlok
+~$*.pptx
+.vscode/
+.idea/
+Thumbs.db

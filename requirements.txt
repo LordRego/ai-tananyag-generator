@@ -1,0 +1,8 @@
+ollama
+pydantic
+python-pptx
+edge-tts
+imageio-ffmpeg
+pywin32; sys_platform == "win32"
+# opcionális (transcribe.py):
+faster-whisper
